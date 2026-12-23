@@ -1,0 +1,8 @@
+.pagina {
+  min-height: 100vh;
+  padding: 50px;
+}
+
+.pagina h1 {
+  margin: 0 0 30px;
+}

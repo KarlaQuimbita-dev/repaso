@@ -1,0 +1,48 @@
+.header {
+  width: 90%;
+  margin: auto;
+  background: #000fa0;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 25px;
+  gap: 24px;
+  min-height: 105px;
+}
+
+.logo {
+  width: 105px;
+  aspect-ratio: 150 / 90;
+  background-image: url('./assets/referencia-completa.webp');
+  background-size: 1248% 2274.4%;
+  background-position: 7.1% 2.2%;
+  background-repeat: no-repeat;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2.5vw, 36px);
+  font-size: clamp(12px, 1.25vw, 18px);
+  font-weight: bold;
+}
+
+.menu .boton {
+  border-radius: 40px;
+  white-space: nowrap;
+}
+
+@media (max-width: 850px) {
+  .header {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 14px;
+  }
+}

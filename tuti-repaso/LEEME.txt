@@ -1,0 +1,32 @@
+PROYECTO DE PRÁCTICA TUTI (React + Vite)
+
+1. Descomprime el ZIP.
+2. Abre la carpeta tuti-repaso en Visual Studio Code.
+3. Abre Terminal > Nueva terminal.
+4. Ejecuta: npm install
+5. Ejecuta: npm run dev
+6. Abre la dirección Local que aparece en la terminal.
+
+PARA PUBLICAR EN NETLIFY
+Opción fácil:
+1. En la terminal, ejecuta npm run build.
+2. Entra a https://app.netlify.com/drop e inicia sesión.
+3. Arrastra SOLO la carpeta dist que se genera dentro del proyecto.
+4. Netlify te entrega un enlace público.
+
+Opción con GitHub:
+1. Crea un repositorio y sube el proyecto a GitHub.
+2. En Netlify, importa ese repositorio y confirma npm run build y dist.
+3. La configuración de rutas está incluida en netlify.toml y public/_redirects.
+
+PARA EL EXAMEN
+main.jsx: BrowserRouter habilita la navegación.
+Header.jsx: Link y to crean las opciones del menú.
+App.jsx: Routes y Route relacionan una ruta con un componente.
+Principal.jsx: reúne todos los componentes de la página inicial.
+Pagina.jsx: muestra el título de cada página y un botón de regreso.
+Los archivos CSS dan diseño a sus componentes.
+
+Las imágenes de referencia se aprovechan visualmente con CSS de las capturas suministradas. No son imágenes originales independientes.
+Las páginas internas son de práctica y no contienen información comercial ni formularios reales.
+Proyecto académico de demostración, no sitio oficial de TuTi.

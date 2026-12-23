@@ -1,0 +1,52 @@
+.inicio {
+  background: #03508f;
+  min-height: 410px;
+  padding: 35px 3%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.inicio-texto {
+  width: 43%;
+  text-align: center;
+  color: white;
+}
+
+.inicio-texto h1 {
+  font-size: clamp(28px, 3.4vw, 49px);
+  line-height: 1.04;
+  margin: 0 0 58px;
+  font-weight: 900;
+}
+
+.mapa {
+  width: 37%;
+  max-width: 500px;
+  aspect-ratio: 225 / 200;
+  background-image: url('./assets/referencia-banner.webp');
+  background-size: 299.11% 197%;
+  background-position: 84.82% 37.11%;
+  background-repeat: no-repeat;
+  border-radius: 5px;
+}
+
+@media (max-width: 650px) {
+  .inicio {
+    flex-direction: column;
+    padding: 40px 22px;
+  }
+
+  .inicio-texto {
+    width: 100%;
+  }
+
+  .inicio-texto h1 {
+    margin-bottom: 28px;
+  }
+
+  .mapa {
+    width: 85%;
+  }
+}
